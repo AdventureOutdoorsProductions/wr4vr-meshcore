@@ -6,15 +6,23 @@ MeshCore gives you off-grid text messaging over low-power 915 MHz LoRa radios. I
 
 > **Status:** Planning. Phase 1 covers the Villa Rica core (Carroll and Douglas counties).
 
-## What's here (planned)
+## What's here
+
+Start with the [documentation index](docs/README.md).
 
 | Folder | Contents |
 | --- | --- |
-| `docs/repeater/` | Repeater build: BOM, assembly, firmware and config, placement, troubleshooting, maintenance |
-| `docs/companion/` | Companion builds: BOM, setup, usage, troubleshooting |
-| `docs/network/` | Coverage plan, site list, standard radio settings, naming convention |
-| `configs/` | Standard configuration files and scripts |
-| `diagrams/` | Network and build diagrams |
+| [`docs/`](docs/README.md) | Index of all documents, and the [official MeshCore sources](docs/sources.md) every fact comes from |
+| [`docs/network/`](docs/network/) | Coverage plan (phases and backbone), site selection, standard radio settings, naming conventions |
+| [`docs/repeater/`](docs/repeater/) | Repeater build: BOM, assembly, firmware and config, bench test, install, troubleshooting, maintenance |
+| [`docs/companion/`](docs/companion/) | Companion build sheets (Starter, Pocket, Standalone, Home base), usage, troubleshooting |
+| [`docs/build-day/`](docs/build-day/plan.md) | Club repeater build day plan: stations, roles, flow, kit checklist |
+| [`docs/website/`](docs/website/meshcore-page-draft.md) | Draft content for the WR4VR.org MeshCore page |
+| [`inventory/`](inventory/README.md) | Repeater inventory and candidate sites (CSV) |
+| [`configs/`](configs/README.md) | Standard configuration files and scripts (placeholder) |
+| [`diagrams/`](diagrams/README.md) | Network and build diagrams (placeholder) |
+
+Items marked **TBD — verify** have not yet been checked against an official source or decided by the club.
 
 ## Get involved
 
