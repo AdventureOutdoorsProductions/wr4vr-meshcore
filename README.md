@@ -21,6 +21,7 @@ Start with the [documentation index](docs/README.md).
 | [`inventory/`](inventory/README.md) | Repeater inventory and candidate sites (CSV) |
 | [`configs/`](configs/README.md) | Standard configuration files and scripts (placeholder) |
 | [`diagrams/`](diagrams/README.md) | Network and build diagrams (placeholder) |
+| [`meetings/`](meetings/README.md) | Meeting agendas, prep notes, and minutes |
 
 Items marked **TBD — verify** have not yet been checked against an official source or decided by the club.
 
