@@ -48,7 +48,7 @@ TBD — verify the flasher's exact names for these choices, and add screenshots 
    - iPhone: [App Store](https://apps.apple.com/us/app/meshcore/id6742354151?platform=iphone)
 2. **In the MeshCore app**, connect to your board over Bluetooth.
 3. **When asked for a pairing code**, enter the default code `123456` (MeshCore FAQ section 6.5). If the board's screen shows a different code, use that one. TBD — verify on a Heltec V3 and V4.
-4. **In the MeshCore app**, set your name, and choose the radio preset **USA/Canada (Recommended)** ([Standard settings](../network/standard-settings.md#radio-preset)).
+4. **In the MeshCore app**, set your name (suggestions in [Naming conventions](../network/naming-conventions.md#members-own-companions)), and choose the radio preset **USA/Canada (Recommended)** ([Standard settings](../network/standard-settings.md#radio-preset)).
 
 ## 4. Join the club channels
 

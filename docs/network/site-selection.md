@@ -12,7 +12,7 @@ A repeater is only as good as its site. This page explains what makes a good sit
 
 ## Steps at a glance
 
-1. Find candidate sites and add each one to [`inventory/candidate-sites.csv`](../../inventory/candidate-sites.csv).
+1. Find candidate sites, give each a [site code](naming-conventions.md#site-codes), and add each one to [`inventory/candidate-sites.csv`](../../inventory/candidate-sites.csv).
 2. Score each site against the criteria below.
 3. Run a coverage prediction for the best sites.
 4. Field-test the top sites with a real radio.
@@ -56,7 +56,7 @@ When you run a prediction, use these inputs:
 - Antenna gain: 5.8 dBi for the Rokland prototype antenna (from the product listing; TBD — verify on the product page).
 - Transmit power: see [Standard settings](standard-settings.md).
 
-Save a screenshot of each prediction in [`diagrams/`](../../diagrams/README.md) with the site name in the file name.
+Save a screenshot of each prediction in [`diagrams/`](../../diagrams/README.md), named as in [Naming conventions](naming-conventions.md#files-in-this-repository) (for example `villarica-1-prediction.png`).
 
 ## Field test method
 
@@ -96,4 +96,4 @@ Before installing anything, agree these points with the site host. Write them do
 
 ## Privacy
 
-This repository is public. Never put a host's name, phone number, email or street address in it. Use a short site code (for example `VillaRica-site1`) and keep host contact details in the club's private records.
+This repository is public. Never put a host's name, phone number, email or street address in it. Use a [site code](naming-conventions.md#site-codes) (for example `VillaRica-1`) and keep host contact details in the club's private records.

@@ -44,28 +44,18 @@ On a companion, pick **USA/Canada (Recommended)** in the app's radio settings.
 
 ## Naming convention
 
-### Repeaters
+Full rules, town codes and examples: **[Naming conventions](naming-conventions.md)**.
+
+Summary for repeaters:
 
 ```
 WR4VR-RPT-<town>-<site>
 ```
 
-| Part | Meaning | Example |
-|---|---|---|
-| `WR4VR` | Club call sign, so people know it is a club repeater | `WR4VR` |
-| `RPT` | Role: repeater | `RPT` |
-| `<town>` | Nearest town, no spaces, capital letter at the start of each word | `VillaRica`, `Carrollton`, `Douglasville` |
-| `<site>` | Short site code, unique within the town. Not the host's name. | `1`, `2`, `N` (north), `WT` (water tower) |
-
-Examples: `WR4VR-RPT-VillaRica-1`, `WR4VR-RPT-Carrollton-WT`.
-
-**Length limit:** an advertised name can be at most 23 bytes when the repeater also sends its location, and 31 bytes without location ([MeshCore CLI reference](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md), `set name`). Longer names are cut off. Keep names to **23 characters or fewer**, letters, digits and hyphens only (no emoji).
-
-`WR4VR-RPT-` is already 10 characters, so `<town>-<site>` gets 13 at most. TBD — verify: agree short forms for long town names (for example `Douglasville` is 12 characters, so `WR4VR-RPT-Douglasville-1` is 24 and too long; use something like `Dougvl`).
-
-### Companions
-
-Companion names are up to each member. Suggested: your call sign or first name, plus a device hint, for example `KQ4DLD-T1000`. TBD — verify: whether the club wants a suggested format.
+- `<town>`: 9 characters or fewer, from the [town code table](naming-conventions.md#town-codes), for example `VillaRica`, `Carrolltn`.
+- `<site>`: 3 characters or fewer, for example `1`, `WT`. Never the host's name.
+- The whole name must be **23 characters or fewer**, because MeshCore cuts off longer names when the location is sent ([MeshCore CLI reference](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md), `set name`).
+- Examples: `WR4VR-RPT-VillaRica-1`, `WR4VR-RPT-Carrolltn-WT`.
 
 ## Location
 

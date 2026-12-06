@@ -16,8 +16,8 @@ One row per club repeater, including retired ones (mark them retired in `notes`;
 
 | Column | What to enter | Example |
 |---|---|---|
-| name | Repeater name, per [Standard settings](../docs/network/standard-settings.md#naming-convention) | `WR4VR-RPT-VillaRica-1` |
-| site | Site code, not the host's name or address | `VillaRica-1` |
+| name | Repeater name, per [Naming conventions](../docs/network/naming-conventions.md#club-radios) | `WR4VR-RPT-VillaRica-1` |
+| site | [Site code](../docs/network/naming-conventions.md#site-codes), not the host's name or address | `VillaRica-1` |
 | county | County | `Carroll` |
 | host role | Type of host, not their name | `club member`, `business`, `church`, `public agency` |
 | install date | Date installed, `YYYY-MM-DD` | `2027-03-14` |
@@ -32,7 +32,7 @@ One row per site being considered. See [Site selection](../docs/network/site-sel
 
 | Column | What to enter |
 |---|---|
-| site code | Short code, for example `Carrollton-WT` |
+| site code | [Site code](../docs/network/naming-conventions.md#site-codes), for example `Carrolltn-WT` |
 | town | Nearest town |
 | county | County |
 | site type | `tower`, `rooftop`, `hilltop`, `tree line`, other |

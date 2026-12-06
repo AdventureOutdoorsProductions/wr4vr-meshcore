@@ -25,7 +25,7 @@ How to put the prototype repeater hardware together on the bench, before flashin
 3. **On the bench**, fit the battery, if the unit needs one. Check the polarity markings before inserting. TBD — verify battery type and how it fits.
 4. **On the bench**, connect the antenna (or the antenna cable) **before** powering on. Finger-tight is enough for the bench.
 5. **On the bench**, close the enclosure, making sure no wires are pinched and any seals are seated.
-6. **On the bench**, write the planned repeater name (see [Standard settings](../network/standard-settings.md#naming-convention)) on a temporary label.
+6. **On the bench**, write the planned repeater name (see [Naming conventions](../network/naming-conventions.md#club-radios)) on a temporary label.
 7. **Next step:** [Firmware and configuration](firmware-and-config.md).
 
 ## Photos

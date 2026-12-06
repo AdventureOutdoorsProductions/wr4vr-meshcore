@@ -17,7 +17,7 @@ Build, flash, configure and bench-test Phase 1 repeaters as a club, and help mem
 |---|---|---|
 | 4 weeks before | Set the date and venue (tables, power outlets, Wi-Fi for the flasher) | TBD |
 | 4 weeks before | Order repeater kits from the [BOM](../repeater/bom.md); check prices | TBD |
-| 3 weeks before | Confirm sites and names for each repeater ([Standard settings](../network/standard-settings.md#naming-convention)) | TBD |
+| 3 weeks before | Confirm sites and names for each repeater ([Naming conventions](../network/naming-conventions.md)) | TBD |
 | 2 weeks before | Check the current USA/Canada preset in the app still matches [Standard settings](../network/standard-settings.md#radio-preset) | TBD |
 | 2 weeks before | Check the latest MeshCore repeater firmware version; agree which version to flash | TBD |
 | 1 week before | Do a full dry run on one kit, start to finish; fix these docs where they were wrong | TBD |
@@ -65,7 +65,7 @@ Members who only want a companion go straight from Welcome to station 5.
 
 Print one per repeater kit. The builder and the station helpers tick each line.
 
-**Repeater name:** `WR4VR-RPT-________-____`  **Kit number:** ____
+**Repeater name:** `WR4VR-RPT-_________-___` (23 characters or fewer)  **Kit number:** `KIT-____-__`
 
 ### Station 1: Welcome
 - [ ] All parts present (check against the [BOM](../repeater/bom.md))

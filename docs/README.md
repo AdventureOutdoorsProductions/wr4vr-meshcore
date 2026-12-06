@@ -26,7 +26,8 @@ For the planning team.
 |---|---|
 | [Coverage plan](network/coverage-plan.md) | The three build phases, counties and backbone diagram |
 | [Site selection](network/site-selection.md) | What makes a good repeater site, prediction tools, field testing, host permission |
-| [Standard settings](network/standard-settings.md) | Radio preset, naming convention, advert interval, admin passwords |
+| [Standard settings](network/standard-settings.md) | Radio preset, transmit power, advert interval, admin passwords |
+| [Naming conventions](network/naming-conventions.md) | How to name repeaters, sites, channels, kits, files and records |
 
 ## Repeaters
 

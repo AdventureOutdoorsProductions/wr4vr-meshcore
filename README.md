@@ -13,7 +13,7 @@ Start with the [documentation index](docs/README.md).
 | Folder | Contents |
 | --- | --- |
 | [`docs/`](docs/README.md) | Index of all documents, and the [official MeshCore sources](docs/sources.md) every fact comes from |
-| [`docs/network/`](docs/network/) | Coverage plan (phases and backbone), site selection, standard radio settings and naming convention |
+| [`docs/network/`](docs/network/) | Coverage plan (phases and backbone), site selection, standard radio settings, naming conventions |
 | [`docs/repeater/`](docs/repeater/) | Repeater build: BOM, assembly, firmware and config, bench test, install, troubleshooting, maintenance |
 | [`docs/companion/`](docs/companion/) | Companion build sheets (Starter, Pocket, Standalone, Home base), usage, troubleshooting |
 | [`docs/build-day/`](docs/build-day/plan.md) | Club repeater build day plan: stations, roles, flow, kit checklist |

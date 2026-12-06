@@ -52,13 +52,13 @@ This page explains where the club plans to put repeaters, in what order, and why
 
 ## Backbone diagram
 
-This shows how the phases connect. Site names are placeholders until sites are confirmed.
+This shows how the phases connect. Site names are placeholders until sites are confirmed; real names follow [Naming conventions](naming-conventions.md).
 
 ```mermaid
 flowchart TB
   subgraph P1["Phase 1: Villa Rica core (Carroll + Douglas)"]
-    VR1["WR4VR-RPT-VillaRica-site1 (TBD)"]
-    VR2["WR4VR-RPT-VillaRica-site2 (TBD)"]
+    VR1["WR4VR-RPT-VillaRica-1 (TBD)"]
+    VR2["WR4VR-RPT-VillaRica-2 (TBD)"]
     CAR["Carroll county site (TBD)"]
     DOU["Douglas county site (TBD)"]
     VR1 --- VR2

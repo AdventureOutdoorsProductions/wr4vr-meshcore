@@ -64,7 +64,7 @@ Type each command, press Enter, and check the reply before the next one. Replace
    set radio 910.525,62.5,7,5
    ```
 
-3. **In the console**, set the repeater's name (see the [naming convention](../network/standard-settings.md#naming-convention)):
+3. **In the console**, set the repeater's name (see the [naming conventions](../network/naming-conventions.md#club-radios)):
 
    ```
    set name WR4VR-RPT-<town>-<site>

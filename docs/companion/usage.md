@@ -46,7 +46,7 @@ A **channel** is a group chat. Everyone with the channel's key can read it.
 | Channel | Who can read it | How to join |
 |---|---|---|
 | Public | Anyone using MeshCore | Already in the app by default. TBD — verify. |
-| WR4VR club channel | Club members | TBD — verify. The club will decide the name and share the key in person, by QR code, at meetings. |
+| WR4VR club channel (proposed name `WR4VR`, see [Naming conventions](../network/naming-conventions.md#channels)) | Club members | TBD — verify. The club will decide the name and share the key in person, by QR code, at meetings. |
 | Test channel | Anyone testing | TBD — verify whether the club wants a separate test channel. |
 
 **Joining by QR code:** a MeshCore channel QR code holds a link in the form `meshcore://channel/add?name=<name>&secret=<secret>` ([MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md), section 7.5). Scan it with the MeshCore app. TBD — verify the exact app steps and add screenshots.
