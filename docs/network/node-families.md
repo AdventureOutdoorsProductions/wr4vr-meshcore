@@ -49,6 +49,7 @@ Names are proposals. See [Naming](#naming-what-we-call-these) for the reasoning 
 | R2 | **Community repeater** | Secondary backbone repeater | Fills coverage between backbone sites, at places the club can reach and fix easily | Club | about $250 |
 | R3 | **Home repeater** | Personal stationary repeater | A member's own fixed repeater at home or on their land, extending local coverage | Member | about $100 to $200 |
 | R4 | **Roving repeater** | Personal mobile repeater | A repeater in a vehicle or on a tripod, for events, outings, search and emergencies | Member or club | about $100 to $200 |
+| R5 | **Canopy repeater** *(proposed addition)* | — | A fixed repeater hoisted into a treetop on a rope, built to be lowered for service | Member or club | about $100 to $250 |
 
 ### Personal (companions)
 
@@ -150,6 +151,42 @@ Every family is described with the same attributes, so gaps are easy to spot:
 | Kit-able | Yes, as a club go-kit |
 | **Caution** | A repeater that moves can **break routes**. Other radios learn paths through it, and those paths stop working when it drives away (MeshCore FAQ section 5.3). **Proposal:** R4 repeats when **parked or deployed**, and acts as a companion while driving. **Q6:** does the club agree? This is why the proposed name is "roving" rather than "mobile". |
 
+### R5 Canopy repeater (proposed addition)
+
+Suggested by a club member: a repeater pulled up into a treetop on a rope or cable. It sits between a Home repeater (fixed, stays put) and a Roving repeater (self-contained, built to be handled). Trees are often the highest point a member has, and a hoisted unit needs no roof work, no mast and no tower.
+
+**Why a separate family and not a Home variant:** the electronics are the same as R3, but almost everything a builder or kit has to get right is different: the shape, the hoist, the solar layout, how it is serviced and how it is protected. Those are exactly the things a family's build sheet and kit cover. **Q12:** does the club agree it is its own family, or would it rather treat "canopy" as a mounting option for Home and Community repeaters?
+
+| Attribute | Proposal |
+|---|---|
+| Job | Get a repeater high at a home, farm, camp or park where a tree is the tallest thing around |
+| Owner and access | Usually member-owned (Home), sometimes club-owned at a Community site. Reached from the ground by lowering it on its rope, **not** by climbing |
+| Board | Same as R3: RAK4631 on RAK19007, or a SenseCAP P1 adapted to hang |
+| Firmware role | Repeater |
+| Radio power | `set tx 21` |
+| Antenna | Vertical, hanging below or standing above the body, clear of branches. Built into the unit so there is no coax running down the trunk |
+| Shape | Tall and narrow, so it rises through branches without snagging. Top lifting eye, a bottom tether point, the antenna on the long axis |
+| Hoist | A throw line or arborist rope over a high, healthy branch, ideally through a pulley on a tree-friendly sling, with the line tied off at the base. Lowering it for service takes minutes. A light bottom tether stops it spinning and swinging into branches |
+| Solar | Canopy light comes from changing directions, so panels face **several ways** (for example three or four small panels around the body) instead of one panel facing south. Size the battery for several cloudy, shaded days. Check summer (leaves on) and winter (leaves off) |
+| Power | Self-contained: built-in cells or a small LiFePO4 pack, no cable to the ground |
+| Enclosure | IP65, UV-rated, a light colour to limit heat, sealed against insects, and hard to chew (squirrels) |
+| GPS | No. Location typed in once and rounded, as for R3 |
+| Location in adverts | Fixed, rounded |
+| Tiers | Good: P1 on a hoist line. Better: purpose-built canopy body with multi-direction solar. Best: Better plus a pulley sling, bottom tether and a bigger battery |
+| Kit-able | Yes, once a body design is proven. A good candidate for a 3D-printed or PVC-pipe body |
+
+Things a Canopy build sheet must cover:
+
+| Topic | Proposal |
+|---|---|
+| Service | Always lower it on its rope; nobody climbs to fix it. Check the rope and sling at every service visit, since ropes wear and UV-age |
+| Sway | Wind swings the unit. Tether the bottom, hang it clear of branches, and expect a slightly varying signal on windy days |
+| Leaves | Wet leaves soak up 915 MHz signal. Get the antenna **above** the canopy if the tree allows, not inside it |
+| Tree health | No nails, screws or wire wrapped around branches. Use wide slings that don't cut bark, and pick a healthy branch |
+| Permission | Written permission from the landowner, and follow park or public land rules. Never on utility poles or near power lines |
+| Lightning | Tall trees attract strikes. Keep the unit self-contained with no metal path to the ground or the house, use non-conductive rope, and accept that a strike may destroy it. Keep the cost low for that reason |
+| Safety | Never throw a line near overhead power lines. Stand clear when raising or lowering. TBD — verify a safe working load for the rope and sling |
+
 ### C1 Handheld
 
 | Attribute | Proposal |
@@ -209,8 +246,8 @@ This is where economies of scale come from. The fewer rows in this table, the be
 
 | Part | Used by | Proposal |
 |---|---|---|
-| RAK4631 WisBlock core | R1, R2, R3, R4, C1, C4 | The one DIY board. Stock spares. |
-| WisBlock base | R1 to R4 (RAK19007), C1 (RAK19003 or RAK19007) | Two base boards at most. TBD — verify whether one base can serve all |
+| RAK4631 WisBlock core | R1 to R5, C1, C4 | The one DIY board. Stock spares. |
+| WisBlock base | R1 to R5 (RAK19007), C1 (RAK19003 or RAK19007) | Two base boards at most. TBD — verify whether one base can serve all |
 | SenseCAP Solar Node P1 | R1 (interim), R2, R3 | The ready-made repeater |
 | GPS module | R4, C1 | **One standard module.** See [GPS standard](#gps-standard) |
 | Repeater antenna (Rokland 5.8 dBi) | R1, R2, R3, R4 go-kit, C4 | One antenna model, one connector plan, shared spares |
@@ -220,7 +257,7 @@ This is where economies of scale come from. The fewer rows in this table, the be
 
 ## GPS standard
 
-**Rule:** GPS only where the node moves: **R4 Roving repeater** and **all companions** (C1, C2, C3). Fixed repeaters (R1, R2, R3) get their location typed in once.
+**Rule:** GPS only where the node moves: **R4 Roving repeater** and **all companions** (C1, C2, C3). Fixed repeaters (R1, R2, R3, R5) get their location typed in once.
 
 **Proposed standard module: Quectel L76K** (GPS + GLONASS + BeiDou), because the same module turns up across the shared core:
 
@@ -254,6 +291,7 @@ Proposals for the club to accept or reject:
 | **Gateway / observer** (a radio wired to a computer, for a live map or Home Assistant) | Add later as a sixth infrastructure type, only if the club wants a public map. **Q8:** does the club want one? | Different job: it watches the mesh rather than extending it |
 | **Starter (Heltec V3/V4)** | Keep as a "use what you have" page, not a kit family | ESP32 board, higher power; many members already own one |
 | **Standalone (T-Deck)** | Fold into Handheld as the "Best" tier | Same job as a handheld, just without the phone |
+| **Tree-hoisted repeater** | Add as R5 Canopy repeater (or a mounting option, see Q12) | Same electronics as Home, but a different shape, hoist, solar layout and service method |
 | **Mobile vs portable repeater** | Merge into one R4 Roving family | Same hardware; the difference is only where it's set up |
 | **Backbone vs Community** | Keep both | Same hardware, but different reliability and power standards because access is so different |
 
@@ -266,6 +304,7 @@ Goals for the names: plain English, one or two words, understood by non-hams, an
 | Backbone repeater | Tower repeater, Core repeater | "Backbone" is already used in the [coverage plan](coverage-plan.md) |
 | Community repeater | Town repeater, Fill-in repeater, Secondary repeater | Says what it serves, not how it ranks; "secondary" undersells it |
 | Home repeater | Member repeater, Personal repeater | "Home" says where it lives; ownership is in the inventory |
+| Canopy repeater | Tree repeater, Treetop repeater, Hoist repeater | Says where it lives; short; doesn't sound like a vehicle |
 | Roving repeater | Mobile repeater, Portable repeater, Go-kit repeater | Covers vehicle and tripod; avoids implying it should repeat while driving |
 | Handheld | Field companion, Walkie | Matches what hams already call a handheld radio |
 | Pocket | — | Already used in the docs |
@@ -299,6 +338,7 @@ Each family gets one symbol, so mesh diagrams read like a blueprint everyone und
 | Q9 | Family names? | As proposed above |
 | Q10 | Any family missing, or any that should go? | Open |
 | Q11 | Do the diagram symbols make sense? | Discuss once names settle |
+| Q12 | Is the Canopy repeater its own family, or a mounting option for Home and Community repeaters? | Its own family |
 
 ## Next steps after feedback
 

@@ -21,10 +21,11 @@ One symbol per [node family](../../docs/network/node-families.md), so every diag
 | **Blue** | Club-owned |
 | **Green** | Member-owned repeater |
 | **Orange** | Personal companion |
-| **Two-letter code** | The family: BB Backbone, CM Community, HM Home repeater, RV Roving, HH Handheld, PK Pocket, TG Tag, HB Home base |
+| **Two-letter code** | The family: BB Backbone, CM Community, HM Home repeater, RV Roving, CN Canopy, HH Handheld, PK Pocket, TG Tag, HB Home base |
 | **"G" badge** | Has GPS |
 | **Dashed outline** | Moves around (Roving), or experimental (Tag) |
 | **Triangle on top** | Tower site (Backbone) |
+| **Ring on a line at the top** | Hoisted on a rope (Canopy) |
 
 Shape and code both carry the meaning, so the symbols still work printed in black and white.
 
@@ -32,8 +33,8 @@ Shape and code both carry the meaning, so the symbols still work printed in blac
 
 | File | What it is |
 |---|---|
-| `r1-backbone-repeater.svg` ... `c4-home-base.svg` | One SVG per family. Open in a browser, or drop into any drawing tool. |
-| `wr4vr-meshcore-stencil.drawio.xml` | A custom shape library for draw.io (diagrams.net) with all eight symbols |
+| `r1-backbone-repeater.svg` ... `r5-canopy-repeater.svg`, `c1-handheld.svg` ... `c4-home-base.svg` | One SVG per family. Open in a browser, or drop into any drawing tool. |
+| `wr4vr-meshcore-stencil.drawio.xml` | A custom shape library for draw.io (diagrams.net) with all nine symbols |
 | `preview.png` | The picture above |
 
 ## Recommended tool: draw.io (diagrams.net)
