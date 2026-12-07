@@ -6,7 +6,7 @@
 | Last reviewed | 2026-12-07 |
 | Applies to | Every WR4VR MeshCore network diagram |
 
-![Preview of the eight node family symbols](preview.png)
+![Preview of the nine node family symbols](preview.png)
 
 ## Purpose
 
