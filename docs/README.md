@@ -36,6 +36,7 @@ For repeater builders and installers.
 | Document | What it covers |
 |---|---|
 | [Backbone hardware standard](repeater/backbone-standard.md) | Which board backbone sites use, and the FCC power limits per board (proposed) |
+| [Backbone test builds shopping list](repeater/backbone-test-bom.md) | Parts for the RAK4631 and High Power test repeaters |
 | [Bill of materials](repeater/bom.md) | Parts list and estimated costs |
 | [Assembly](repeater/assembly.md) | Putting the hardware together |
 | [Firmware and configuration](repeater/firmware-and-config.md) | Flashing, configuring and the sign-off checklist |

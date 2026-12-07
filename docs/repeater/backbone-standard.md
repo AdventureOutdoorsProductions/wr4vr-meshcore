@@ -116,7 +116,7 @@ If the club does use this kit:
 | Item | Plan |
 |---|---|
 | Kit to buy | RAK WisMesh High Power Booster kit, **900 MHz**, **external 5 V** (label code 002) |
-| Power settings | Kit at `set tx 13` (about 21 dBm). P1 at `set tx 21`. Same USA 62.5 kHz preset. |
+| Radios | High Power kit at `set tx 13` (about 21 dBm) against a 22 dBm board at `set tx 21`: a DIY RAK4631 build (or a P1). Same USA 62.5 kHz preset. Parts: [test builds shopping list](backbone-test-bom.md). |
 | Setup | Same site, same antenna model and cable, swapped onto the mast one at a time, a week each. TBD — verify the site. |
 | Measure | SNR and RSSI both ways to at least two distant repeaters, number of neighbors heard, and battery voltage at dawn |
 | Pass for the kit | Clearly better links in both directions (TBD — verify the margin, proposed 3 dB) at the same legal output, with enough solar to hold the battery |
