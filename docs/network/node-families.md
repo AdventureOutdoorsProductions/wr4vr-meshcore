@@ -168,7 +168,8 @@ Suggested by a club member: a repeater pulled up into a treetop on a rope or cab
 | Shape | Tall and narrow, so it rises through branches without snagging. Top lifting eye, a bottom tether point, the antenna on the long axis |
 | Hoist | A throw line or arborist rope over a high, healthy branch, ideally through a pulley on a tree-friendly sling, with the line tied off at the base. Lowering it for service takes minutes. A light bottom tether stops it spinning and swinging into branches |
 | Solar | Canopy light comes from changing directions, so panels face **several ways** (for example three or four small panels around the body) instead of one panel facing south. Size the battery for several cloudy, shaded days. Check summer (leaves on) and winter (leaves off) |
-| Power | Self-contained: built-in cells or a small LiFePO4 pack, no cable to the ground |
+| Power | Self-contained: built-in cells, or the **Community-level** option (small 12 V LiFePO4, MPPT and a 12 V to 5 V converter) with no cable to the ground. Budget converters such as DROK buck modules are fine here |
+| Hardening | **Community grade, not Backbone grade.** It can be lowered and fixed in minutes, so it doesn't need the industrial parts and extra reserve that a tower site needs |
 | Enclosure | IP65, UV-rated, a light colour to limit heat, sealed against insects, and hard to chew (squirrels) |
 | GPS | No. Location typed in once and rounded, as for R3 |
 | Location in adverts | Fixed, rounded |
