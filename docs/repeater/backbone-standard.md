@@ -53,7 +53,9 @@ The club's rule: if official MeshCore firmware can't run on a board, the club do
 
 ### The two limits that apply
 
-1. **The FCC grant for the RAK13302** (FCC ID 2AF6B-13302) allows about **290 mW (24.6 dBm)** conducted. RAK's store page says about 24.5 dBm. A radio has to stay within its grant to be used under Part 15, so 1 W (30 dBm) is not allowed. Highest grant-compliant setting: **`set tx 16`** (24 dBm).
+Where the "1 W" number comes from: 15.247(b)(2) and (b)(3) allow up to 1 W conducted in 902 to 928 MHz, but only for a frequency hopper with at least 50 channels, or a digital system at least 500 kHz wide (15.247(a)). Two more limits then apply to our radios:
+
+1. **The FCC grant for the RAK13302** (FCC ID 2AF6B-13302) allows about **290 mW (24.6 dBm)** conducted. RAK's store page says about 24.5 dBm. A radio has to be certified and used within its grant under Part 15 (15.201, 15.21), so 1 W (30 dBm) is not allowed. Highest grant-compliant setting: **`set tx 16`** (24 dBm).
 2. **The bandwidth question.** FCC rule 15.247 says a digital system in 902 to 928 MHz needs a bandwidth of at least 500 kHz, and caps power density at 8 dBm in any 3 kHz. The club preset uses 62.5 kHz. People read this two ways:
    - Cautious reading: the power density cap applies. At 62.5 kHz that works out to about **21 dBm (125 mW)** conducted, for **every** board, not only the 1 W kit.
    - Strict reading: a 62.5 kHz signal isn't covered by 15.247 at all, so only the much lower limits of 15.249 apply.
@@ -88,7 +90,12 @@ So on the club preset, the "1 W" kit transmits about as strongly as a plain 22 d
 Use it only if the club decides either:
 
 - to move the club mesh to a **500 kHz** preset (then `set tx 16`, inside the grant), or
-- to run backbone links under **Part 97** (ham rules), which allows more power but **doesn't allow encryption**. MeshCore encrypts direct and channel messages, so Part 97 would need its own club decision.
+- to run backbone links under **Part 97** (ham rules). Part 97 allows 1 W: 33 cm is a ham band, spread spectrum is capped at 10 W PEP (97.313(j)), and an equipment grant doesn't limit a ham station. But Part 97 also requires:
+  - no messages encoded to obscure their meaning (97.113(a)(4), 97.311(a)). MeshCore encrypts direct and channel messages, and a repeater forwards them without decrypting them.
+  - contacts only with other amateur stations (97.111). Unlicensed club-mesh users can't use a Part 97 link.
+  - station ID at least every 10 minutes during a communication (97.119). MeshCore packets don't carry a call sign.
+
+  So a Part 97 link fits only a closed, unencrypted, licensed-only backbone, and needs its own club decision.
 
 If the club does use this kit:
 
