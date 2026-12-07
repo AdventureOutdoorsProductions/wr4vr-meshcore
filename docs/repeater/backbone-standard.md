@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | **Proposed** (needs a club decision; see [Decision needed](#decision-needed)) |
+| Status | **Test first.** On 2026-12-07 Chris chose to buy one High Power kit and test it against a P1 before the club picks a standard. See [Decision](#decision). |
 | Last reviewed | 2026-12-07 |
 | Applies to | WR4VR **backbone** repeaters: the high sites that link towns and counties together |
 | Firmware checked | `repeater-v1.19.0` (released 2026-12-03) |
@@ -19,7 +19,7 @@ This page is not legal advice. The FCC limits below are what the club found in p
 |---|---|
 | Can the RAK WisMesh High Power ("1 W") Booster kit run MeshCore? | **Yes.** It is in the official MeshCore flasher with Repeater firmware, and MeshCore turns on its amplifier. See [Gate check](#gate-check-can-it-run-meshcore). |
 | Can the club run it at 1 W under FCC Part 15? | **No.** Its FCC grant allows about 290 mW (24.6 dBm). On the club's 62.5 kHz preset, a cautious reading of the rules caps every board at about 21 dBm. See [Power limits](#power-limits-fcc-part-15). |
-| Proposed backbone board | A **standard 22 dBm nRF52840 board**: the Seeed SenseCAP Solar Node P1 (the club prototype), or a RAK4631 WisBlock. |
+| Backbone board until the test is done | A **standard 22 dBm nRF52840 board**: the Seeed SenseCAP Solar Node P1 (the club prototype), or a RAK4631 WisBlock. |
 | Where the "1 W" kit fits | An approved **upgrade path**, only if the club moves to a 500 kHz preset or decides to run under Part 97 (ham rules). |
 | What actually adds range | Site height, a clear view between backbone sites, a good antenna (up to 6 dBi), and short, low-loss cable. |
 
@@ -107,13 +107,21 @@ If the club does use this kit:
 | Battery | Must stay above about 3.7 V under load | Amplifier output collapses below that |
 | `set tx` | Never leave it at the default 22 | Default is 1 W, outside the grant |
 
-## Decision needed
+## Decision
 
-TBD — verify: the club picks one, and records it in a decision record:
+**2026-12-07, Chris:** buy **one** High Power kit and test it side by side with a SenseCAP P1 before the club picks the backbone standard. Until the test is done, new backbone sites use the P1.
 
-1. **Proposed:** backbone uses the SenseCAP P1 (or RAK4631) at `set tx 21` on the USA 62.5 kHz preset. The High Power kit stays an upgrade path.
-2. Buy one High Power kit for a side-by-side bench and field test against a P1, capped at `set tx 13`.
-3. Use the High Power kit for backbone sites now, capped at `set tx 13` on 62.5 kHz.
+### Side-by-side test (proposed)
+
+| Item | Plan |
+|---|---|
+| Kit to buy | RAK WisMesh High Power Booster kit, **900 MHz**, **external 5 V** (label code 002) |
+| Power settings | Kit at `set tx 13` (about 21 dBm). P1 at `set tx 21`. Same USA 62.5 kHz preset. |
+| Setup | Same site, same antenna model and cable, swapped onto the mast one at a time, a week each. TBD — verify the site. |
+| Measure | SNR and RSSI both ways to at least two distant repeaters, number of neighbors heard, and battery voltage at dawn |
+| Pass for the kit | Clearly better links in both directions (TBD — verify the margin, proposed 3 dB) at the same legal output, with enough solar to hold the battery |
+| If it passes | Write a decision record making the kit the backbone board, and add its BOM |
+| If it doesn't | P1 stays the backbone board. Keep the kit for a 500 kHz or Part 97 trial. |
 
 Also open: whether the club moves to a 500 kHz preset, and whether any links run under Part 97. Both change the numbers above.
 
