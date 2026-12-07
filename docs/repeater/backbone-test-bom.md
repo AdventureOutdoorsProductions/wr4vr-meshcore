@@ -31,12 +31,15 @@ Both boards are in the official MeshCore flasher with Repeater firmware. Enclosu
 | Ref | Part | Make / model | Qty | Est. cost | Where | Notes |
 |---|---|---|---|---|---|---|
 | B1 | Board kit | RAK **WisMesh High Power Booster Starter Kit** (RAK10724): RAK19007 + RAK3401 + RAK13302. Variant: **External 5V Powered / 900 MHz** | 1 | $39.00 | [RAK store](https://store.rakwireless.com/products/meshtastic-1w-lora-booster-kit-rak3401) (Rokland SKU 116257, $49.97, was sold out) | The power option **can't be changed** after purchase. Includes the 5 V supply cable, IPEX-to-SMA cable and SMA antenna. MeshCore's default for this board is 1 W: set `set tx 13` before it goes on the air. |
-| B2 | Solar charger, 5 V out | Waveshare **Solar Power Manager (C)**: MPPT, 6 to 24 V solar in, holds 3 x 18650, regulated **5 V / 3 A** out | 1 | about $20 (verify) | [Waveshare](https://www.waveshare.com/solar-power-manager-c.htm) | Feeds the kit's external 5 V input. Use its **screw-terminal** 5 V output, not the fast-charge USB ports. Keeps charging off the RAK board, which avoids the TX drop one user saw. |
-| B3 | Battery cells | 18650 Li-ion, high-drain, name brand, all the **same model and charge** | 3 | about $18 (verify) | A trusted battery seller | The amplifier draws about 410 mA at 5 V when sending at `set tx 13`. |
-| B4 | Solar panel | 12 V nominal, **10 W** panel (open-circuit voltage under 24 V) | 1 | about $25 (verify) | Any solar seller | Set B2's MPPT switch to 18 V. Don't use a panel over 24 V open-circuit. |
-| B5 | Antenna pigtail | IPEX (U.FL) to N-female bulkhead, 8 in | 1 | $6.27 | [Rokland](https://store.rokland.com/collections/all/products/uflipex-ipx-mini-pci-to-n-female-bulkhead-pigtail-cable-extension-rg178) | Same as A5. |
+| B2 | Solar charge controller | Victron **SmartSolar MPPT 75/10** (with load output and Bluetooth) | 1 | about $60 to $90 (verify) | Solar retailers, for example [Renewable Outdoors](https://renewableoutdoors.com/products/victron-smartsolar-mppt-75-10-solar-charge-controller) | Its load output feeds B5 and switches the radio off and on with the battery. See the [tower power design](backbone-standard.md#tower-power-design-high-power-kit). |
+| B3 | Battery | 12.8 V **LiFePO4**, about 12 Ah, BMS **with low-temperature charge protection** | 1 | about $50 (verify) | A battery seller | Check that the listing names low-temperature (charge) protection. |
+| B4 | Solar panel | 12 V nominal, **20 W** monocrystalline | 1 | about $35 (verify) | Any solar seller | Well under the controller's 75 V limit. |
+| B5 | 5 V converter | Mean Well **DDR-15G-5**: 9 to 36 V in, 5 V 3 A out, -40 to +85 °C, DIN rail | 1 | about $20 (verify) | [Jameco](https://www.jameco.com/z/DDR-15G-5-MEAN-WELL-MEAN-WELL-DDR-15G-5-15W-DIN-Rail-Isolated-DC-DC-Converter-9-36V-Input-5V-3A-Output_2275871.html?CID=MERCH), Digi-Key or Mouser | Wire its 5 V output to the kit's 5 V supply cable. |
+| B6 | Fuses | Inline blade-fuse holders, 2 with fuses (about 5 A at the battery, 2 A on the load) | 1 set | about $10 (verify) | Auto parts or hardware store | |
+| B7 | Mounting | Short DIN rail and screws | 1 | about $5 (verify) | Electronics seller | For B5, inside the enclosure. |
+| B8 | Antenna pigtail | IPEX (U.FL) to N-female bulkhead, 8 in | 1 | $6.27 | [Rokland](https://store.rokland.com/collections/all/products/uflipex-ipx-mini-pci-to-n-female-bulkhead-pigtail-cable-extension-rg178) | Same as A5. |
 
-TBD — verify on the bench: whether the RAK19007 base also needs its own LiPo when the kit runs from external 5 V. RAK's pages don't agree on this.
+TBD — verify on the bench: that the kit runs with no LiPo on the base board when it is fed from external 5 V. RAK's pages don't agree on this.
 
 ## Shared: antennas and outdoor parts
 
@@ -51,20 +54,20 @@ TBD — verify on the bench: whether the RAK19007 base also needs its own LiPo w
 
 ## Enclosures
 
-Printed in ASA or PETG (outdoor rated; not PLA), light coloured, with the N bulkhead on the **bottom** or side so water can't pool on it. Build B needs a bigger box for the 3 cells and the charger. TBD — verify: enclosure models, kept in the fabrication files.
+Printed in ASA or PETG (outdoor rated; not PLA), light coloured, with the N bulkhead on the **bottom** or side so water can't pool on it. Build B needs a bigger box (or a bought IP66 box) for the battery, charge controller and converter. TBD — verify: enclosure models, kept in the fabrication files.
 
 ## Rough total
 
 | Build | About |
 |---|---|
 | A (RAK4631) without antenna | $67 |
-| B (High Power) without antenna | $108 |
+| B (High Power, tower power system) without antenna | $250 |
 | Shared antennas, jumpers and outdoor parts | $185 |
-| **All of it** | **about $360**, plus filament and shipping. Every "verify" price is an estimate. |
+| **All of it** | **about $500**, plus filament and shipping. Every "verify" price is an estimate. |
 
 ## Safety
 
 - **Connect the antenna before you power up, every time**, especially on Build B. The amplifier can be damaged with nothing on its output.
 - Lithium cells: match cells before putting them in parallel, never charge unattended on the bench, and retire any damaged or swollen cell.
-- Li-ion cells shouldn't charge below freezing. TBD — verify: whether the B2 charger stops charging when cold.
+- Li-ion and LiFePO4 cells mustn't charge below freezing. Build B's battery BMS and controller stop charging when cold; Build A's 18650 has no such protection, so keep Build A for the test, not for a tower.
 - Keep people at least 20 cm from a transmitting antenna.
