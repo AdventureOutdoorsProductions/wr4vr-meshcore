@@ -14,6 +14,10 @@ This folder is empty for now. It will hold:
 - **Network diagrams** that are too detailed for the [coverage plan](../docs/network/coverage-plan.md).
 - **Build diagrams**, such as how a repeater's antenna, surge arrestor and ground connect.
 
+## Stencil
+
+The club's [node family stencil](stencil/README.md) has one symbol per type of radio, as SVG files and a draw.io library. Use it in every network diagram.
+
 ## Rules for this folder
 
 - Prefer [Mermaid](https://mermaid.js.org/) diagrams written in Markdown, because GitHub shows them and changes are easy to review. The [coverage plan](../docs/network/coverage-plan.md) has an example.
