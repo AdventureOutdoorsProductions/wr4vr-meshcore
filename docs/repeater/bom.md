@@ -52,6 +52,7 @@ These boards also have MeshCore repeater firmware (checked in the MeshCore sourc
 | Heltec V3 | Yes (`heltec_v3`) | ESP32 based. Uses more power than nRF52 boards; better on mains power than solar. TBD — verify. |
 | Heltec V4 | Yes (`heltec_v4`) | See the MeshCore FAQ section 7.7 for its transmit power setting. |
 | Heltec T114 | Yes (`heltec_t114`) | nRF52 based, low power. |
+| RAK WisMesh High Power Booster kit (RAK3401 + RAK13302) | Yes (`rak3401`; flasher name "RAK WisMesh 1W Booster (3401 + 13302)") | Sold as "1 W", but its FCC grant allows about 24.6 dBm, and the firmware default is 1 W. Read the [Backbone hardware standard](backbone-standard.md) before buying or flashing one. |
 
 > **TBD — verify:** Which alternative board, if any, the club standardizes on after Phase 1. Record the decision in a decision record.
 

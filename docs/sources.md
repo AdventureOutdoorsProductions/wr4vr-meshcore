@@ -36,6 +36,7 @@ Where the FAQ and the CLI reference disagree, the firmware source code decides.
 | Fact | Source says | Where |
 |---|---|---|
 | Repeater flood advert interval default | 47 hours | CLI reference, and `examples/simple_repeater/MyMesh.cpp` in the MeshCore repo. The FAQ (section 2.4) says 12 hours; that text is out of date. |
+| RAK WisMesh High Power ("1 W") Booster kit support | The official flasher lists "RAK WisMesh 1W Booster (3401 + 13302)" with Repeater firmware; `repeater-v1.19.0` includes `RAK_3401_repeater`; the firmware turns on the SKY66122 amplifier and defaults to `LORA_TX_POWER=22` (about 30 dBm out). Checked 2026-12-07. | Flasher `config.json`; `variants/rak3401/` in the MeshCore repo |
 | SenseCAP Solar Node P1 support | The firmware has a `sensecap_solar` board with repeater and companion builds. Its board file links to Seeed's Solar Node wiki page. | `variants/sensecap_solar/` and `boards/seeed_sensecap_solar.json` in the MeshCore repo |
 
 ## How to mark something not yet verified

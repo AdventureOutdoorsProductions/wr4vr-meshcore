@@ -41,6 +41,8 @@ On a companion, pick **USA/Canada (Recommended)** in the app's radio settings.
 | Transmit power (`set tx`) | TBD — verify | [MeshCore CLI reference](https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md): range 1 to 22 dBm, default "varies by board" |
 
 > **TBD — verify:** Pick a club value for each board that, with the antenna gain, stays within FCC Part 15 limits. The CLI reference warns that `set tx` controls only the LoRa chip and that "some nodes have an additional power amplifier stage which increases the total output." Check each board's manual.
+>
+> Proposed values per board, and the FCC limits behind them, are in the [Backbone hardware standard](../repeater/backbone-standard.md#power-limits-fcc-part-15).
 
 ## Naming convention
 
