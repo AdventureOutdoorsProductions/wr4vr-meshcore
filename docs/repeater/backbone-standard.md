@@ -102,10 +102,54 @@ If the club does use this kit:
 | Item | Requirement | Why |
 |---|---|---|
 | Model | **900 MHz** (US915) variant | The 800 MHz variant is for Europe |
-| Power variant | **External 5 V** (label code 002), fed from a solar MPPT charger with a regulated 5 V / 1.5 A output | A user on the RAK forum saw output drop badly while the onboard solar charger was charging. Feeding 5 V from a separate charger fixed it. The power option can't be changed after purchase. |
+| Power variant | **External 5 V** (label code 002), fed by the [tower power design](#tower-power-design-high-power-kit) below | A user on the RAK forum saw output drop badly while the onboard solar charger was charging. Feeding 5 V from a separate charger fixed it. The power option can't be changed after purchase. |
 | Antenna | Connected **before** the first power-up, every time | The IPEX output can be damaged with no load |
 | Battery | Must stay above about 3.7 V under load | Amplifier output collapses below that |
 | `set tx` | Never leave it at the default 22 | Default is 1 W, outside the grant |
+
+## Tower power design (High Power kit)
+
+Backbone repeaters may live on towers that are hard to reach, so the power system has to run for years and recover by itself after a long dark spell.
+
+### How the kit is powered
+
+- **One 5 V input runs everything.** On the External 5V kit, RAK says the 5 V input powers the RAK13302 amplifier **and** the base board, the RAK3401 core and the other modules. It also charges a battery plugged into the base board.
+- **You don't supply 3.3 V.** The RAK19007 base board makes the 3.3 V rail for the RAK3401 from its own regulator.
+- The MeshCore firmware keeps the base board's switched rail on (pin IO2) and turns on the amplifier (pin IO3).
+- Load: about 12 mA receiving at 5 V. At `set tx 13`, about 410 mA peaks while sending (1,000 mA at full power). The 5 V supply must hold steady through those peaks.
+
+### Proposed design: 12 V LiFePO4 system with a 5 V industrial converter
+
+```
+Solar panel 12 V, 20 W
+   -> Victron SmartSolar MPPT 75/10 (charge controller)
+        -> 12.8 V LiFePO4 battery, 12 Ah, BMS with low-temperature charge cut-off  [fuse]
+        -> controller LOAD output (low-voltage disconnect)  [fuse]
+             -> Mean Well DDR-15G-5 (9-36 V in, 5 V 3 A out)
+                  -> RAK13302 external 5 V input
+```
+
+| Choice | Why |
+|---|---|
+| LiFePO4 battery, not 18650 or LiPo cells | Safer in summer heat in a sealed box on a tower, thousands of cycles, and its BMS can stop charging below freezing (Li-ion must not charge below 0 °C). |
+| Name-brand MPPT controller with a load output | Charges the battery correctly, and the **load output switches the radio off** when the battery runs low and **back on automatically** when the sun has recharged it. That is the brownout plan: a clean power-off, then a clean reboot, with no site visit. Bluetooth lets you check the battery history from the ground. |
+| Industrial 12 V to 5 V converter | Rated -40 to +85 °C, 3 A (7 x the 410 mA peak), and its output stays at 5 V whatever the battery voltage. Hobby 5 V boost boards and solar "power manager" boards don't say what they do when cold, when empty or when restarting, so the club doesn't use them on towers. |
+| No LiPo on the base board | One battery system only. TBD — verify on the bench that the kit runs with no base-board battery. |
+| Fuses at the battery and on the load | Protect the wiring and battery from a short. |
+
+Settings (TBD — verify on the bench): load output off at about 12.0 V and back on at about 13.0 V. Use the controller's LiFePO4 charge profile and its low-temperature charge cut-off.
+
+### Power budget (estimate, TBD — verify on the bench)
+
+| Item | Per day |
+|---|---|
+| Radio at `set tx 13`, busy repeater | about 3 Wh |
+| Charge controller and converter idle draw | about 7 Wh |
+| **Total** | **about 10 Wh** |
+| Battery 12.8 V x 12 Ah, 80 % usable | about 120 Wh: **about 12 days** with no sun |
+| 20 W panel, about 3 sun hours on a Georgia winter day, after losses | about 40 Wh in, 4 x the load |
+
+The same design suits any backbone radio: a standard 22 dBm board can run from the same 5 V supply through its USB-C port.
 
 ## Decision
 
@@ -116,7 +160,7 @@ If the club does use this kit:
 | Item | Plan |
 |---|---|
 | Kit to buy | RAK WisMesh High Power Booster kit, **900 MHz**, **external 5 V** (label code 002) |
-| Power settings | Kit at `set tx 13` (about 21 dBm). P1 at `set tx 21`. Same USA 62.5 kHz preset. |
+| Radios | High Power kit at `set tx 13` (about 21 dBm) against a 22 dBm board at `set tx 21`: a DIY RAK4631 build (or a P1). Same USA 62.5 kHz preset. Parts: [test builds shopping list](backbone-test-bom.md). |
 | Setup | Same site, same antenna model and cable, swapped onto the mast one at a time, a week each. TBD — verify the site. |
 | Measure | SNR and RSSI both ways to at least two distant repeaters, number of neighbors heard, and battery voltage at dawn |
 | Pass for the kit | Clearly better links in both directions (TBD — verify the margin, proposed 3 dB) at the same legal output, with enough solar to hold the battery |
