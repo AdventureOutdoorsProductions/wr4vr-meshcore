@@ -48,8 +48,8 @@ Names are proposals. See [Naming](#naming-what-we-call-these) for the reasoning 
 | R1 | **Backbone repeater** | Core backbone repeater | Links towns and counties from towers and other high sites that are hard to reach | Club | about $500 |
 | R2 | **Community repeater** | Secondary backbone repeater | Fills coverage between backbone sites, at places the club can reach and fix easily | Club | about $250 |
 | R3 | **Home repeater** | Personal stationary repeater | A member's own fixed repeater at home or on their land, extending local coverage | Member | about $100 to $200 |
-| R4 | **Roving repeater** | Personal mobile repeater | A repeater in a vehicle or on a tripod, for events, outings, search and emergencies | Member or club | about $100 to $200 |
-| R5 | **Canopy repeater** *(proposed addition)* | — | A fixed repeater hoisted into a treetop on a rope, built to be lowered for service | Member or club | about $100 to $250 |
+| R4 | **Canopy repeater** *(proposed addition)* | — | A fixed repeater hoisted into a treetop on a rope, built to be lowered for service | Member or club | about $100 to $250 |
+| R5 | **Roving repeater** | Personal mobile repeater | A repeater in a vehicle or on a tripod, for events, outings, search and emergencies | Member or club | about $100 to $200 |
 
 ### Personal (companions)
 
@@ -133,25 +133,7 @@ Every family is described with the same attributes, so gaps are easy to spot:
 | Kit-able | Yes (as a "buy a P1, here's the mount" recipe, or the R2 kit) |
 | Rules | Must use the club's [standard settings](standard-settings.md) and register in the inventory so the planning team can see coverage. **Q5:** does a member repeater need club sign-off, or just the settings? |
 
-### R4 Roving repeater
-
-| Attribute | Proposal |
-|---|---|
-| Job | A repeater that goes where it's needed: in a vehicle, or on a tripod or a mast at a field day, public-service event, search or emergency |
-| Owner and access | Member-owned, plus one or two club-owned go-kits |
-| Board | RAK4631 on a RAK19007 base, with the club's standard GPS module. Ready-made car repeaters (for example a magnet-mount unit) are fine if they run official MeshCore firmware |
-| Firmware role | Repeater |
-| Radio power | `set tx 21` |
-| Antenna | Magnet-mount 915 MHz antenna on the roof (vehicle), or a 5.8 dBi on a tripod mast (go-kit) |
-| Power | Vehicle 12 V through a fused, automotive-rated 12 V to 5 V converter (car electrical systems have voltage spikes), plus a small battery so it survives engine start. Go-kit: a 12 V battery box |
-| Enclosure | Weather-resistant box; nothing loose in the cabin |
-| GPS | **Yes, the only repeater family with GPS.** Firmware commands: `gps on`, `gps advert share` (live location in adverts) or `gps setloc` (save the current spot once parked) |
-| Location in adverts | Live or set-on-arrival |
-| Tiers | Good: magnet-mount repeater, no GPS. Better: RAK4631 + GPS + roof antenna. Best: go-kit with tripod mast, 12 V battery and both antennas |
-| Kit-able | Yes, as a club go-kit |
-| **Caution** | A repeater that moves can **break routes**. Other radios learn paths through it, and those paths stop working when it drives away (MeshCore FAQ section 5.3). **Proposal:** R4 repeats when **parked or deployed**, and acts as a companion while driving. **Q6:** does the club agree? This is why the proposed name is "roving" rather than "mobile". |
-
-### R5 Canopy repeater (proposed addition)
+### R4 Canopy repeater (proposed addition)
 
 Suggested by a club member: a repeater pulled up into a treetop on a rope or cable. It sits between a Home repeater (fixed, stays put) and a Roving repeater (self-contained, built to be handled). Trees are often the highest point a member has, and a hoisted unit needs no roof work, no mast and no tower.
 
@@ -187,6 +169,24 @@ Things a Canopy build sheet must cover:
 | Permission | Written permission from the landowner, and follow park or public land rules. Never on utility poles or near power lines |
 | Lightning | Tall trees attract strikes. Keep the unit self-contained with no metal path to the ground or the house, use non-conductive rope, and accept that a strike may destroy it. Keep the cost low for that reason |
 | Safety | Never throw a line near overhead power lines. Stand clear when raising or lowering. TBD — verify a safe working load for the rope and sling |
+
+### R5 Roving repeater
+
+| Attribute | Proposal |
+|---|---|
+| Job | A repeater that goes where it's needed: in a vehicle, or on a tripod or a mast at a field day, public-service event, search or emergency |
+| Owner and access | Member-owned, plus one or two club-owned go-kits |
+| Board | RAK4631 on a RAK19007 base, with the club's standard GPS module. Ready-made car repeaters (for example a magnet-mount unit) are fine if they run official MeshCore firmware |
+| Firmware role | Repeater |
+| Radio power | `set tx 21` |
+| Antenna | Magnet-mount 915 MHz antenna on the roof (vehicle), or a 5.8 dBi on a tripod mast (go-kit) |
+| Power | Vehicle 12 V through a fused, automotive-rated 12 V to 5 V converter (car electrical systems have voltage spikes), plus a small battery so it survives engine start. Go-kit: a 12 V battery box |
+| Enclosure | Weather-resistant box; nothing loose in the cabin |
+| GPS | **Yes, the only repeater family with GPS.** Firmware commands: `gps on`, `gps advert share` (live location in adverts) or `gps setloc` (save the current spot once parked) |
+| Location in adverts | Live or set-on-arrival |
+| Tiers | Good: magnet-mount repeater, no GPS. Better: RAK4631 + GPS + roof antenna. Best: go-kit with tripod mast, 12 V battery and both antennas |
+| Kit-able | Yes, as a club go-kit |
+| **Caution** | A repeater that moves can **break routes**. Other radios learn paths through it, and those paths stop working when it drives away (MeshCore FAQ section 5.3). **Proposal:** R5 repeats when **parked or deployed**, and acts as a companion while driving. **Q6:** does the club agree? This is why the proposed name is "roving" rather than "mobile". |
 
 ### C1 Handheld
 
@@ -250,21 +250,21 @@ This is where economies of scale come from. The fewer rows in this table, the be
 | RAK4631 WisBlock core | R1 to R5, C1, C4 | The one DIY board. Stock spares. |
 | WisBlock base | R1 to R5 (RAK19007), C1 (RAK19003 or RAK19007) | Two base boards at most. TBD — verify whether one base can serve all |
 | SenseCAP Solar Node P1 | R1 (interim), R2, R3 | The ready-made repeater |
-| GPS module | R4, C1 | **One standard module.** See [GPS standard](#gps-standard) |
-| Repeater antenna (Rokland 5.8 dBi) | R1, R2, R3, R4 go-kit, C4 | One antenna model, one connector plan, shared spares |
+| GPS module | R5, C1 | **One standard module.** See [GPS standard](#gps-standard) |
+| Repeater antenna (Rokland 5.8 dBi) | R1, R2, R3, R5 go-kit, C4 | One antenna model, one connector plan, shared spares |
 | Coax, N-type arrestor, grounding | R1, R2, R3 (Better), C4 (roof) | One cable type and arrestor model |
 | 12 V LiFePO4 + MPPT + 5 V converter | R1 (industrial parts), R2 (budget parts allowed) | Same wiring diagram, two parts grades |
-| Enclosure | R1, R2, R4 go-kit | One box size if it fits the battery. TBD — verify |
+| Enclosure | R1, R2, R5 go-kit | One box size if it fits the battery. TBD — verify |
 
 ## GPS standard
 
-**Rule:** GPS only where the node moves: **R4 Roving repeater** and **all companions** (C1, C2, C3). Fixed repeaters (R1, R2, R3, R5) get their location typed in once.
+**Rule:** GPS only where the node moves: **R5 Roving repeater** and **all companions** (C1, C2, C3). Fixed repeaters (R1 to R4) get their location typed in once.
 
 **Proposed standard module: Quectel L76K** (GPS + GLONASS + BeiDou), because the same module turns up across the shared core:
 
 | Where | Module |
 |---|---|
-| RAK4631 builds (R4, C1 DIY) | RAK12501 WisBlock GNSS (Quectel L76K) |
+| RAK4631 builds (R5, C1 DIY) | RAK12501 WisBlock GNSS (Quectel L76K) |
 | Seeed Wio Tracker L1 (C1 ready-made) | Quectel L76K, built in. TBD — verify |
 | Heltec T114 (if the club ever adds it) | Optional L76K GNSS add-on. TBD — verify |
 
@@ -292,8 +292,8 @@ Proposals for the club to accept or reject:
 | **Gateway / observer** (a radio wired to a computer, for a live map or Home Assistant) | Add later as a sixth infrastructure type, only if the club wants a public map. **Q8:** does the club want one? | Different job: it watches the mesh rather than extending it |
 | **Starter (Heltec V3/V4)** | Keep as a "use what you have" page, not a kit family | ESP32 board, higher power; many members already own one |
 | **Standalone (T-Deck)** | Fold into Handheld as the "Best" tier | Same job as a handheld, just without the phone |
-| **Tree-hoisted repeater** | Add as R5 Canopy repeater (or a mounting option, see Q12) | Same electronics as Home, but a different shape, hoist, solar layout and service method |
-| **Mobile vs portable repeater** | Merge into one R4 Roving family | Same hardware; the difference is only where it's set up |
+| **Tree-hoisted repeater** | Add as R4 Canopy repeater (or a mounting option, see Q12) | Same electronics as Home, but a different shape, hoist, solar layout and service method |
+| **Mobile vs portable repeater** | Merge into one R5 Roving family | Same hardware; the difference is only where it's set up |
 | **Backbone vs Community** | Keep both | Same hardware, but different reliability and power standards because access is so different |
 
 ## Naming: what we call these

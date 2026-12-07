@@ -33,7 +33,7 @@ Shape and code both carry the meaning, so the symbols still work printed in blac
 
 | File | What it is |
 |---|---|
-| `r1-backbone-repeater.svg` ... `r5-canopy-repeater.svg`, `c1-handheld.svg` ... `c4-home-base.svg` | One SVG per family. Open in a browser, or drop into any drawing tool. |
+| `r1-backbone-repeater.svg` ... `r5-roving-repeater.svg`, `c1-handheld.svg` ... `c4-home-base.svg` | One SVG per family. Open in a browser, or drop into any drawing tool. |
 | `wr4vr-meshcore-stencil.drawio.xml` | A custom shape library for draw.io (diagrams.net) with all nine symbols |
 | `preview.png` | The picture above |
 
