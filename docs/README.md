@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 |
+| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
 | Applies to | Everything under `docs/` |
 
 Start here. This page lists every document in this repository and who it is for.
@@ -52,7 +52,7 @@ For anyone who wants to send and receive messages.
 
 | Document | What it covers |
 |---|---|
-| [Starter build](companion/starter.md) | Heltec V3 or V4 board, 3D-printed case, phone app |
+| [Starter build](companion/starter.md) | Heltec V4 handheld: battery, GPS, 3D-printed case, phone app. Also what to do with parts you already have. |
 | [Pocket build](companion/pocket.md) | Seeed T1000-E or RAK WisMesh Tag, ready-made |
 | [Standalone build](companion/standalone.md) | LilyGO T-Deck, with its own screen and keyboard |
 | [Home base build](companion/home-base.md) | A companion with an attic or rooftop antenna |
@@ -73,4 +73,5 @@ For anyone who wants to send and receive messages.
 | [`inventory/`](../inventory/) | Spreadsheets (CSV) of installed repeaters and candidate sites |
 | [`configs/`](../configs/README.md) | Standard configuration files and scripts (placeholder) |
 | [`diagrams/`](../diagrams/README.md) | Network and build diagrams (placeholder) |
+| [`docs/discussions/`](discussions/README.md) | How the work here came about |
 | [Sources](sources.md) | The official MeshCore sources every fact comes from |

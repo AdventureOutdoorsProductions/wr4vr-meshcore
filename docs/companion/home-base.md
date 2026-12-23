@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 |
+| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
 | Applies to | Any companion board connected to a fixed attic or rooftop antenna |
 | Costs checked | Not yet. Every price below is a placeholder. |
 
@@ -28,9 +28,9 @@ A home base is still a **companion**: it does not repeat messages for others. If
 
 ## 1. Flash and pair
 
-Follow steps 2 to 4 of the [Starter build](starter.md) (flash Companion BLE firmware, pair with the app, set the USA/Canada preset).
+Follow steps 2 and 3 of the [Starter build](starter.md) (flash Companion BLE firmware, pair with the app, set the USA/Canada preset).
 
-MeshCore also has Wi-Fi companion firmware for some boards, but the MeshCore FAQ (section 7.6) says you must compile it yourself with your Wi-Fi name and password. That is an advanced option and not covered here. Never commit a Wi-Fi password to this repository.
+The radio can also connect over Wi-Fi. The MeshCore FAQ (section 7.6) says you must compile that firmware yourself, but in `companion-v1.19.0` the Heltec V3 and V4 Bluetooth firmware already includes Wi-Fi, off until a network name is saved ([source](../sources.md#facts-checked-against-the-meshcore-source-code)). That is an advanced option and not covered here. Never commit a Wi-Fi password to this repository.
 
 ## 2. Install the antenna
 
