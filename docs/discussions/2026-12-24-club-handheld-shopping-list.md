@@ -6,7 +6,7 @@
 | Last updated | 2026-12-24 |
 | Repo and part path | wr4vr-meshcore/docs/companion/ |
 | Status | Open |
-| PRs | This PR |
+| PRs | [PR 8](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/8) |
 | Thread | Build shopping list for club handheld |
 
 ## What started it
@@ -56,3 +56,26 @@ None yet.
 **Chris**, 2026-12-24 15:16 ET
 
 > was going to order some electronics to build out a couple prototypes of the club standard handheld.  Can you generate a shopping list per handheld?
+
+**Claude**, 2026-12-24, after 15:16 ET
+
+> Each handheld needs five parts, about **$74** before shipping, or about **$148** for two. I took "club standard handheld" to mean the draft RAK4631 Handheld, not the Heltec V4 you built yesterday. If you meant the Heltec, tell me before you order.
+>
+> | Part | Per handheld | For two | Price each |
+> |---|---|---|---|
+> | [RAK WisBlock starter kit](https://store.rakwireless.com/products/wisblock-meshtastic-starter-kit): RAK19007 base, "OLED Soldered", 900 MHz | 1 | 2 | $30.99 |
+> | [RAK12501 GPS](https://store.rakwireless.com/products/wisblock-rak12501-gnss-module), antenna included | 1 | 2 | $8.90 |
+> | [RAK antenna pigtail](https://store.rakwireless.com/products/mhf-to-sma-connector): MHF-1 to **SMA female**, 100 mm | 1 | 2 | $5.00 |
+> | [Rokland 915 MHz whip](https://store.rokland.com/products/2-5-dbi-sma-male-915-mhz-soft-flexible-whip-antenna-for-t-beam-t-echo-other-lora), SMA male | 1 | 2 | $11.97 |
+> | [EEMB 2,000 mAh LiPo](https://ameridroid.com/products/eemb-3-7v-2000mah-lipo-battery-lp103454-jst-ph-20-rak-wismesh-compatible) with the RAK plug | 1 | 2 | $16.95 |
+>
+> I read these prices from the seller pages, but I couldn't confirm stock on every part.
+>
+> **What I chose where the draft was open**
+> - **Pigtail:** RAK's page says the kit's own cable is RP-SMA, which won't make contact with a regular SMA whip.
+> - **Battery:** The RAK base takes a JST PH 2.0 plug. Your 3,000 mAh cells only work if theirs matches in size and polarity. Check the new cells against the + mark too, because the seller says RAK bases have no reverse-polarity protection.
+> - **Case, switch and button:** Hold off on these. I found no published case that fits this mix of parts, so I recommend we design one once you can measure them.
+>
+> **One risk:** in the current MeshCore firmware, turning GPS off doesn't cut power to this GPS module. By my math, it alone could drain the battery in about 4.5 days, so measure that on the first unit.
+>
+> The block diagram is attached. The full list and bench checks are in [PR 8](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/8) for your review. Nothing has been built or tested yet.
