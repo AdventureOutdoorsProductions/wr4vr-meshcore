@@ -55,7 +55,7 @@ That is inside the draft cost target of $60 to $120, before the case, switch and
 
 **GPS may drain the battery even when switched off.** In the `companion-v1.19.0` RAK4631 build, turning GPS off stops the firmware listening to a RAK12501 but doesn't cut its power. Only one repeater build has the power switching option. RAK lists 18 mA for the module while tracking, so by calculation the GPS alone would empty 2,000 mAh in about 4.5 days. Check 3 decides whether the RAK12501 stays the club's GPS standard for handhelds.
 
-**Button.** The firmware reads a screen button on `AIN1` (header J11) but turns on no pull-up, so a button there probably needs its own resistor. TBD — verify before ordering one.
+**Button.** The firmware reads a screen button on `AIN1` (header J11) and turns on the chip's own pull-up (`variants/rak4631/RAK4631Board.cpp`), so a plain push button from `AIN1` to ground should work with no extra resistor. TBD — verify on the bench.
 
 ## Safety
 
