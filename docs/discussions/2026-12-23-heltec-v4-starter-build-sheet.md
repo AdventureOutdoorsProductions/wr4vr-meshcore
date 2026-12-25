@@ -3,10 +3,10 @@
 | | |
 |---|---|
 | Started | 2026-12-23 |
-| Last updated | 2026-12-23 |
+| Last updated | 2026-12-24 |
 | Repo and part path | wr4vr-meshcore/docs/companion/ |
 | Status | Open |
-| PRs | This PR (Starter build sheet v0.2) |
+| PRs | [PR 7](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/7) |
 | Thread | Claude Code in the cloud, picked up from the Claude chat "MeshCore companion build" |
 
 ## What started it
@@ -55,7 +55,7 @@ The [Starter build](../companion/starter.md) is now a full build sheet in the Bu
 
 ## Related records
 
-None yet.
+- [Shopping list for the club handheld prototypes](2026-12-24-club-handheld-shopping-list.md), a different handheld (RAK4631)
 
 ## Looking back
 
@@ -74,3 +74,34 @@ The bench work was discussed in a separate Claude chat, which is not available t
 > Preflight done. I read this repo's CLAUDE.md, the Build Sheets, Documentation, Photo Intake and Knowledge Preservation standards, and `starter.md`. No open PRs conflict. **Next step:** I'll check the open facts (firmware option, case license, parts), then draft the page.
 >
 > `starter.md` still says "TBD" for the case, connector and battery, and `node-families.md` calls Starter a "use what you have" page. Your decisions fit both.
+
+**Claude**, 2026-12-23, when the PR opened
+
+> The Starter page is now a full Heltec V4 build sheet, ready for your review: [wr4vr-meshcore PR 7](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/7). It includes a table for members who already own a V4, a V3, a battery, an antenna or a case. The case, SMA, material and naming choices are listed as proposals for the club.
+>
+> **What I found while checking**
+> - **Firmware:** recommend the Bluetooth version. In the current MeshCore release (v1.19.0), the V4's Bluetooth firmware also has Wi-Fi built in, so its screen always shows an IP line.
+> - **Pairing code:** our page said `123456`, which is wrong for a radio with a screen. The V4 shows a new code each time it starts. I fixed this on the Starter and troubleshooting pages.
+> - **Screw length:** a search summary of the case page says M3 x 14 for the V4. You found 14 mm barely catches, so the sheet says 16 and flags the difference.
+> - **Naming by role:** this contradicted the naming page, so I updated its suggested pattern to names like `Sam-Handheld`. I also removed the example there that used a real call sign.
+>
+> **Still open**
+> - **Photos:** none reached this session, so the page has a marked gap.
+> - **Case license:** Printables is blocked from here, so I couldn't read it.
+> - **Prices:** only the board has one, about $27 at Rokland. It came from a search result and is marked "verify".
+> - **GPS:** the fix after gluing is marked as not tested.
+> - **Step order:** I worked out the assembly order from your notes, so check it against how you built yours.
+>
+> **Your next step:** in this Claude Code session, attach your photos of the board in the case, the glue points and the finished front. Leave out the back of the case and any computer screens. I'll strip the location data and add them to the same PR.
+>
+> Should I watch PR 7 for comments and respond to them?
+
+**Chris**, 2026-12-23, before 18:11 ET
+
+> Watch PR 7
+
+Claude then posted short status notes while the PR waited: no changes, no comments.
+
+**Chris**, 2026-12-24 19:21 ET, on the PR
+
+> good to go
