@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1, proposed. Club to confirm. |
-| Last reviewed | 2026-12-06 |
+| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
 | Applies to | Every named thing in the WR4VR mesh: radios, sites, channels, kits, files and records |
 
 ## Purpose
@@ -29,7 +29,7 @@ This page is the single home for naming rules. Other docs link here.
 | Club room server (if the club runs one) | `WR4VR-BBS-<town>-<site>` | `WR4VR-BBS-VillaRica-1` |
 | Club test or spare radio | `WR4VR-TST-<nn>` | `WR4VR-TST-01` |
 | Club-owned companion (demo or loaner) | `WR4VR-CMP-<nn>` | `WR4VR-CMP-03` |
-| Member's own companion | `<callsign or first name>-<device>` (suggested) | `KQ4DLD-T1000` |
+| Member's own companion | `<callsign or first name>-<role>` (suggested) | `Sam-Handheld` |
 | Site code | `<town>-<site>` | `VillaRica-1` |
 | Club channel | `WR4VR` or `WR4VR-<purpose>` | `WR4VR-Test` |
 | Build day kit | `KIT-<YYYY>-<nn>` | `KIT-2027-04` |
@@ -133,11 +133,12 @@ TBD — verify: which towns the club actually needs codes for, and which county 
 Your companion's name is shown to everyone on the mesh, so it is up to you. Suggested pattern:
 
 ```
-<callsign or first name>-<device>
+<callsign or first name>-<role>
 ```
 
-Examples: `KQ4DLD-T1000`, `Sam-TDeck`.
+Examples: `Sam-Handheld`, `Sam-Pocket`, `Sam-Home`.
 
+- Name the radio for its **role** (what it is for), not its board model. The name still makes sense after you swap the board.
 - Using your call sign helps other club members recognize you. You don't need a ham licence to use MeshCore, so a first name or nickname is fine.
 - Don't use your full name, address or anything that pins down where you live.
 - Don't start your name with `WR4VR-`. That prefix is reserved for club radios.

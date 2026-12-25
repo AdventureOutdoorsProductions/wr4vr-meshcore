@@ -5,4 +5,5 @@ How the work in this repo came about: what was asked, the context at the time, w
 | Date | Discussion | Status |
 |---|---|---|
 | 2026-12-24 | [Shopping list for the club handheld prototypes](2026-12-24-club-handheld-shopping-list.md) | Open |
+| 2026-12-23 | [Heltec V4 handheld as the Starter build sheet](2026-12-23-heltec-v4-starter-build-sheet.md) | Open |
 | 2026-12-12 | [Keep every Claude on the AOP Way](2026-12-12-keep-every-claude-on-the-aop-way.md) | Concluded |
