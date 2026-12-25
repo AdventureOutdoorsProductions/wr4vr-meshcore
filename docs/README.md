@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
+| Last reviewed | 2026-12-06 (part updated 2026-12-24) |
 | Applies to | Everything under `docs/` |
 
 Start here. This page lists every document in this repository and who it is for.
@@ -53,6 +53,7 @@ For anyone who wants to send and receive messages.
 | Document | What it covers |
 |---|---|
 | [Starter build](companion/starter.md) | Heltec V4 handheld: battery, GPS, 3D-printed case, phone app. Also what to do with parts you already have. |
+| [Handheld prototypes shopping list](companion/handheld-prototype-bom.md) | Electronics for the RAK4631 handheld prototypes, with a block diagram |
 | [Pocket build](companion/pocket.md) | Seeed T1000-E or RAK WisMesh Tag, ready-made |
 | [Standalone build](companion/standalone.md) | LilyGO T-Deck, with its own screen and keyboard |
 | [Home base build](companion/home-base.md) | A companion with an attic or rooftop antenna |
