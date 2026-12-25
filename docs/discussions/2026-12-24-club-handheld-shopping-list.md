@@ -6,7 +6,7 @@
 | Last updated | 2026-12-24 |
 | Repo and part path | wr4vr-meshcore/docs/companion/ |
 | Status | Open |
-| PRs | [PR 8](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/8) |
+| PRs | [PR 8](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/8), and a follow-up PR correcting the button note |
 | Thread | Build shopping list for club handheld |
 
 ## What started it
@@ -79,3 +79,7 @@ None yet.
 > **One risk:** in the current MeshCore firmware, turning GPS off doesn't cut power to this GPS module. By my math, it alone could drain the battery in about 4.5 days, so measure that on the first unit.
 >
 > The block diagram is attached. The full list and bench checks are in [PR 8](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/8) for your review. Nothing has been built or tested yet.
+
+**Chris**, 2026-12-24 19:21 ET (comment on PR 8, then merged)
+
+> good to go
