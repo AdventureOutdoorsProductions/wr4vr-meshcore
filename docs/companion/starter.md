@@ -6,7 +6,7 @@
 | Status | Draft v0.3. Used once: one unit built and working. |
 | Version | Sheet v0.3, for the Heltec WiFi LoRa 32 **V4** (tested on a V4.3). V3 owners: see [Parts you may already have](#parts-you-may-already-have). |
 | Time | TBD — verify on the next build. Allow extra for printing the case. |
-| Files | Case: [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-buttons.stl). [Credit and license](../../print-files/heltec-v4-case/README.md#source-and-license) |
+| Files | Case: [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-buttons.stl). [Credit and license](../../print-files/heltec-v4-h1-plus-case/README.md#source-and-license) |
 | Last used | 2026-12-23, one Heltec V4.3 handheld |
 | Costs checked | Not yet. Every price below is a placeholder. |
 
@@ -59,7 +59,7 @@ Building more than one? Finish and test one end to end first.
 | C3 | Antenna cable (pigtail) | Board's small LoRa socket to an SMA case connector | 1 | $TBD (verify) | TBD | Rokland lists the board socket as IPEX 1.0. TBD — verify the exact cable and length used. |
 | C4 | Battery | 3000 mAh **protected** LiPo pouch, 3.7 V | 1 | $TBD (verify) | TBD | Rokland lists the board's battery socket as SH1.25, 2-pin. Check polarity before first use. |
 | C5 | GPS (optional) | L76K module with the 8-pin GNSS plug | 1 | $TBD (verify) | TBD | Plugs into the V4's 8-pin GNSS socket. |
-| C6 | Case | [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-buttons.stl) | 1 | $TBD (verify) | Club or member's printer | Print all three. [Credit and license](../../print-files/heltec-v4-case/README.md#source-and-license). |
+| C6 | Case | [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-buttons.stl) | 1 | $TBD (verify) | Club or member's printer | Print all three. [Credit and license](../../print-files/heltec-v4-h1-plus-case/README.md#source-and-license). |
 | C7 | Case screw | M3 x 16 socket head | 1 | $TBD (verify) | Hardware store | Bench: 12 mm never reaches the threads, 14 mm barely catches, 18 mm bottoms out. The original H1 page's M3 x 12 is too short here. TBD — verify: a search summary of the H1+ page says M3 x 14 for the V4, which disagrees with the bench. |
 | C8 | Battery cushion | 3M 5925 foam tape | 1 strip | $TBD (verify) | TBD | Leave the liner on the side facing the battery. |
 | C9 | USB cable | USB-C data cable | 1 | $TBD (verify) | — | Not charge-only. |
@@ -86,7 +86,7 @@ Building more than one? Finish and test one end to end first.
 
 ### 1. Print the case
 
-1. **In a browser**, download the [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-buttons.stl). To add your name or call sign, start with that same front or rear file and add the text in your slicer.
+1. **In a browser**, download the [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-buttons.stl). To add your name or call sign, start with that same front or rear file and add the text in your slicer.
 2. **In the slicer**, check that the front is **25 mm** tall.
 3. **On the printer**, print all three parts. The bench unit is matte PLA; see [Proposals for the club](#proposals-for-the-club) for tougher materials.
 4. **On the bench**, remove all support material, especially crumbs on the rim.
@@ -178,7 +178,7 @@ These came out of the first build. The club has **not** decided them.
 
 | Proposal | Why |
 |---|---|
-| Use the [Heltec V4 case](../../print-files/heltec-v4-case/README.md) as the Starter case | The bench unit fits and closes flush with a 3000 mAh battery and GPS |
+| Use the [H1+ case](../../print-files/heltec-v4-h1-plus-case/README.md) as the Starter case for now | The bench unit fits and closes flush with a 3000 mAh battery and GPS. A case of our own design may come later (TBD — verify); this one would then stay as a second option. |
 | Use **regular SMA** as the club's standard antenna connector | RP-SMA looks the same but doesn't make contact, so one standard avoids dead radios and lets members share antennas |
 | Print club cases in **PETG V0**, and in **PC** for radios kept in vehicles | Matte PLA, used for the first case, softens at about 140 °F |
 | Name radios by **role**, not board model | The name still makes sense after a board swap |

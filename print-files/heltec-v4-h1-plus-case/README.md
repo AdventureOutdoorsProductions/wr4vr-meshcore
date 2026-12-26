@@ -1,4 +1,4 @@
-# Heltec V4 case
+# Heltec V4 H1+ case
 
 A 3D-printed case for the Heltec WiFi LoRa 32 **V4**, with a bendable antenna. It is the case used in the [Starter build](../../docs/companion/starter.md). It is not made for the Heltec V3.
 
@@ -8,9 +8,9 @@ A 3D-printed case for the Heltec WiFi LoRa 32 **V4**, with a bendable antenna. I
 
 | Part | File |
 |---|---|
-| Front | [heltec-v4-case-v0.1.0-front.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-front.stl) |
-| Rear | [heltec-v4-case-v0.1.0-rear.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-rear.stl) |
-| Buttons | [heltec-v4-case-v0.1.0-buttons.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-case/release/heltec-v4-case-v0.1.0-buttons.stl) |
+| Front | [heltec-v4-h1-plus-case-v0.1.0-front.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-front.stl) |
+| Rear | [heltec-v4-h1-plus-case-v0.1.0-rear.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-rear.stl) |
+| Buttons | [heltec-v4-h1-plus-case-v0.1.0-buttons.stl](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-buttons.stl) |
 
 You don't need a GitHub account.
 
