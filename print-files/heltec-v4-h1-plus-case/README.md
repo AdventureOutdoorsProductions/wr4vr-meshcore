@@ -4,6 +4,8 @@ A 3D-printed case for the Heltec WiFi LoRa 32 **V4**, with a bendable antenna. I
 
 **Status:** Untested. The bench unit used the same parts from the designer's page, but nobody has printed from these copies yet.
 
+![The front, rear and buttons](img/parts.png)
+
 ## Print these three files
 
 | Part | File |
@@ -27,7 +29,7 @@ Open the file in your slicer and add text there. If you share your version, cred
 
 - **Machine:** any filament printer that fits the parts.
 - **Material:** see [Proposals for the club](../../docs/companion/starter.md#proposals-for-the-club).
-- **Settings:** TBD — verify on the first print from these files. Print the front and rear with their outside face flat on the build plate.
+- **Settings:** both halves open standing on their edge. In your slicer, lay each one down on its flat outside face. Lying flat, the front is 25 mm tall and the rear is 17.1 mm. Other settings: TBD — verify on the first print from these files.
 - **Assembly:** follow the [Starter build](../../docs/companion/starter.md).
 
 ## Source and license
@@ -39,7 +41,7 @@ These files are **not** covered by this repository's MIT license. They are under
 | [H1+ enhanced case](https://www.printables.com/model/1326866-h1-enhanced-h1-case-for-heltec-v3heltec-v4-by-muzi), the source of these files | vascosim |
 | [H1 case](https://www.printables.com/model/741974-h1-case-for-heltec-v3-running-meshtastic), which the H1+ is based on | muzi.works |
 
-- The files are exact copies. Only the names changed: ORIGINAL-NAMES-TBD.
+- The files are exact copies. Only the names changed. The originals are `v4-case-front-h1-bendable-antenna.stl`, `v4-case-rear-h1-bendable-antenna.stl` and `buttons-v12.stl`.
 - Don't sell the files or cases printed from them.
 - Neither designer endorses the club or this repository.
 
@@ -53,4 +55,4 @@ These files are **not** covered by this repository's MIT license. They are under
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1.0 | DATE-TBD | First copies of the designer's files |
+| v0.1.0 | 2026-12-26 | First copies of the designer's files |

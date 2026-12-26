@@ -42,7 +42,7 @@ PPE: safety glasses when trimming supports or glue.
 | 2 | **On the bench**, battery polarity: plug the battery into a JST test lead and measure the lead with a meter | The battery's + lands on the + side of the board's battery socket | **STOP.** Don't plug it in. Get a battery or lead with the right polarity. |
 | 3 | **On the bench**, the antenna and the cable connector it screws onto | One has a center **pin**, the other a center **socket** | **STOP.** Pin to pin or socket to socket is an SMA and RP-SMA mix. They screw together but don't make contact. |
 | 4 | **On the bench**, the board's label or order page | 915 MHz version | **STOP.** Other versions are for other regions. |
-| 5 | **In the slicer**, the height of the case front | **25 mm** | **Fix.** Use the front file from the parts list. |
+| 5 | **In the slicer**, the height of the case front, lying flat | **25 mm** | **Fix.** Use the front file from the parts list. |
 | 6 | **On the bench**, the screw | M3 x **16** socket head | **Fix.** Other lengths don't work (see [Parts list](#parts-list)). |
 | 7 | **On the bench**, the USB cable | A USB-C **data** cable | **Fix.** A charge-only cable can't flash firmware. |
 
@@ -87,7 +87,7 @@ Building more than one? Finish and test one end to end first.
 ### 1. Print the case
 
 1. **In a browser**, download the [front](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-front.stl), [rear](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-rear.stl) and [buttons](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/raw/main/print-files/heltec-v4-h1-plus-case/release/heltec-v4-h1-plus-case-v0.1.0-buttons.stl). To add your name or call sign, start with that same front or rear file and add the text in your slicer.
-2. **In the slicer**, check that the front is **25 mm** tall.
+2. **In the slicer**, lay the front and rear down on their flat outside faces. They open standing on edge. The front should now be **25 mm** tall.
 3. **On the printer**, print all three parts. The bench unit is matte PLA; see [Proposals for the club](#proposals-for-the-club) for tougher materials.
 4. **On the bench**, remove all support material, especially crumbs on the rim.
 
