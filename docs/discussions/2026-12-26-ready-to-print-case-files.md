@@ -6,7 +6,7 @@
 | Last updated | 2026-12-26 |
 | Repo and part path | wr4vr-meshcore/print-files/heltec-v4-h1-plus-case/ |
 | Status | Open |
-| PRs | PRNUM |
+| PRs | [10](https://github.com/AdventureOutdoorsProductions/wr4vr-meshcore/pull/10) |
 | Thread | Give club ready-to-print case files (WR4VR MeshCore project) |
 
 ## What started it
