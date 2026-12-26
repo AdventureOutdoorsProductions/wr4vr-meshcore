@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
+| Last reviewed | 2026-12-06 (part updated 2026-12-26) |
 | Applies to | Every document in this repository |
 
 ## Purpose
@@ -18,6 +18,7 @@ Every MeshCore fact in these docs (firmware, radio settings, commands) comes fro
 | MeshCore FAQ | Frequently asked questions, kept in the MeshCore repo | <https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md> |
 | MeshCore CLI reference | Every repeater and room server command | <https://github.com/meshcore-dev/MeshCore/blob/main/docs/cli_commands.md> |
 | MeshCore radio presets | How the app's radio presets are published | <https://github.com/meshcore-dev/MeshCore/blob/main/docs/radio_presets.md> |
+| MeshCore website | The official home page, listed as "Main Website" in the FAQ | <https://meshcore.io> |
 | MeshCore docs site | The new documentation site that replaces the GitHub wiki | <https://docs.meshcore.io> |
 | MeshCore flasher | Web page that installs firmware on a device | <https://meshcore.io/flasher> (the FAQ also names <https://flasher.meshcore.io>) |
 | MeshCore config tool | Web page that sets up a repeater over USB | <https://config.meshcore.io> |
@@ -27,7 +28,9 @@ Every MeshCore fact in these docs (firmware, radio settings, commands) comes fro
 
 These were read from the MeshCore GitHub repository on 2026-12-06 (latest release tags at that time: `companion-v1.19.0`, `repeater-v1.19.0`, `room-server-v1.19.0`).
 
-> **TBD — verify:** The web sites `meshcore.co.uk`, `meshcore.io`, `docs.meshcore.io` and the flasher could not be opened while these docs were written. The links above are copied from the MeshCore README and FAQ. Open each one in a browser and confirm it works before the club relies on it. Also confirm which one is the current official home page (`meshcore.co.uk` or `meshcore.io`).
+**Official home page:** `meshcore.io`. The MeshCore FAQ in the core team's repository lists it as the main website, and the README and FAQ link only to `meshcore.io` addresses for the flasher, docs and config tool (checked 2026-12-26). Don't use `meshcore.co.uk`: neither one links to it.
+
+> **TBD — verify:** `meshcore.io`, `docs.meshcore.io` and the flasher could not be opened while these docs were written. The links above are copied from the MeshCore README and FAQ. Open each one in a browser and confirm it works before the club relies on it.
 
 ## Facts checked against the MeshCore source code
 
