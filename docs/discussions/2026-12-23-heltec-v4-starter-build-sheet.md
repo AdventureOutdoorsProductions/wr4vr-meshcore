@@ -41,7 +41,8 @@ The [Starter build](../companion/starter.md) is now a full build sheet in the Bu
 
 - Club to decide: case, SMA connector, case material and role-based names ([proposals](../companion/starter.md#proposals-for-the-club)).
 - Photos: board in the case, glue points, battery socket polarity, finished unit.
-- Case license, and the V4 screw length on the model page. A search summary says M3 x 14; the bench found 14 mm barely catches and 16 mm fits.
+- Case license: answered 2026-12-26, see [Ready-to-print case files](2026-12-26-ready-to-print-case-files.md).
+- The V4 screw length on the model page. A search summary says M3 x 14; the bench found 14 mm barely catches and 16 mm fits.
 - GPS fix after gluing.
 - Prices and buy links, and the exact antenna cable.
 - A club transmit power value for companions.

@@ -20,6 +20,7 @@ Start with the [documentation index](docs/README.md).
 | [`docs/website/`](docs/website/meshcore-page-draft.md) | Draft content for the WR4VR.org MeshCore page |
 | [`inventory/`](inventory/README.md) | Repeater inventory and candidate sites (CSV) |
 | [`configs/`](configs/README.md) | Standard configuration files and scripts (placeholder) |
+| [`print-files/`](print-files/heltec-v4-h1-plus-case/README.md) | Ready-to-print 3D files: the H1+ case for the Heltec V4 |
 | [`diagrams/`](diagrams/README.md) | Network and build diagrams (placeholder) |
 | [`meetings/`](meetings/README.md) | Meeting agendas, prep notes, and minutes |
 
