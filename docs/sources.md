@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 |
+| Last reviewed | 2026-12-06 (part updated 2026-12-23) |
 | Applies to | Every document in this repository |
 
 ## Purpose
@@ -38,6 +38,17 @@ Where the FAQ and the CLI reference disagree, the firmware source code decides.
 | Repeater flood advert interval default | 47 hours | CLI reference, and `examples/simple_repeater/MyMesh.cpp` in the MeshCore repo. The FAQ (section 2.4) says 12 hours; that text is out of date. |
 | RAK WisMesh High Power ("1 W") Booster kit support | The official flasher lists "RAK WisMesh 1W Booster (3401 + 13302)" with Repeater firmware; `repeater-v1.19.0` includes `RAK_3401_repeater`; the firmware turns on the SKY66122 amplifier and defaults to `LORA_TX_POWER=22` (about 30 dBm out). Checked 2026-12-07. | Flasher `config.json`; `variants/rak3401/` in the MeshCore repo |
 | SenseCAP Solar Node P1 support | The firmware has a `sensecap_solar` board with repeater and companion builds. Its board file links to Seeed's Solar Node wiki page. | `variants/sensecap_solar/` and `boards/seeed_sensecap_solar.json` in the MeshCore repo |
+| Heltec V3 and V4 Bluetooth companion firmware includes Wi-Fi | In `companion-v1.19.0` both builds set `ENABLE_WIFI_INTERFACE`. Wi-Fi only starts when a network name is saved, and the home screen shows an `IP:` line either way. The FAQ (section 7.6) still says Wi-Fi needs a self-compiled build. Checked 2026-12-23. | `variants/heltec_v3/platformio.ini`, `variants/heltec_v4/platformio.ini`, `examples/companion_radio/main.cpp`, `src/helpers/ui/companion-new/UITask.cpp` |
+| Bluetooth pairing code on radios with a screen | Random at each start, shown as `Pin:` on the screen, unless a fixed code is saved. `123456` applies when there is no screen. The FAQ (section 6.5) gives only `123456`. Checked 2026-12-23 in `companion-v1.19.0`. | `examples/companion_radio/main.cpp` |
+| Heltec V4 default transmit power | `LORA_TX_POWER=10`, for about 22 dBm out, which matches the FAQ (section 7.7). Checked 2026-12-23 in `companion-v1.19.0`. | `variants/heltec_v4/platformio.ini` |
+
+## Club bench results
+
+Results from a club builder's own bench. They are **not** official MeshCore or manufacturer facts, and pages that use them say so.
+
+| Date | What was tested | Used in |
+|---|---|---|
+| 2026-12-23 | One Heltec V4.3 handheld: case fit, screw length, antenna socket, assembly method, pairing and direct messages | [Starter build](companion/starter.md) |
 
 ## How to mark something not yet verified
 

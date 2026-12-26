@@ -3,12 +3,12 @@
 | | |
 |---|---|
 | Status | Draft v0.1 |
-| Last reviewed | 2026-12-06 |
+| Last reviewed | 2026-12-23 |
 | Applies to | Every companion build |
 
 ## Purpose
 
-Common problems with companions and what to try. Try one fix at a time, then test again. Answers marked FAQ are from the [MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md).
+Common problems with companions and what to try. Try one fix at a time, then test again. Answers marked FAQ are from the [MeshCore FAQ](https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md). Answers marked **Bench** are a club builder's own results, not an official source.
 
 ## My companion doesn't show up in Bluetooth
 
@@ -18,7 +18,8 @@ Common problems with companions and what to try. Try one fix at a time, then tes
 
 ## It asks for a Bluetooth pairing code
 
-The default code is `123456` (FAQ 6.5). If the device has a screen showing a different code, use that.
+- **Radio with a screen (such as a Heltec V3 or V4):** enter the `Pin:` number on its screen. It changes each time the radio starts, unless a fixed one has been set ([source](../sources.md#facts-checked-against-the-meshcore-source-code)).
+- **Radio without a screen:** the default code is `123456` (FAQ 6.5).
 
 ## It paired before, but won't connect now
 
@@ -28,6 +29,26 @@ The default code is `123456` (FAQ 6.5). If the device has a screen showing a dif
 ## My Heltec V3 keeps dropping its Bluetooth connection
 
 The FAQ (section 6.6) says the Heltec V3 has a very small Bluetooth antenna with a range of only a few feet. Keep your phone close to it. The FAQ describes a hardware modification; only try it if you're comfortable soldering.
+
+## My Heltec shows an IP address
+
+That is normal on the Bluetooth firmware, which also has Wi-Fi built in. Wi-Fi stays off until a network name is saved on the radio ([source](../sources.md#facts-checked-against-the-meshcore-source-code)). Leave the screen out of photos you share if it shows a real address.
+
+## My Heltec V4 hears little or nothing, even up close
+
+**Disconnect USB and the battery first.** Then check, on the bench:
+
+1. The antenna cable is on the **LoRa** socket, at the end opposite the USB-C port, between the 868 and 915 marks. The other gold socket is for 2.4 GHz (Bench).
+2. The antenna and its connector have one center **pin** and one center **socket**. SMA and RP-SMA screw together but don't make contact (Bench).
+
+## My Heltec V4 case won't close flush
+
+All from the bench. See the [Starter build](starter.md#4-assemble).
+
+1. Clear glue strings and support crumbs off the rim. This caused the gap at the USB-C end on the first unit.
+2. If the gap springs back open, **stop**. Something is pushing on the battery. Find it before you close the case.
+3. Measure the case front. It should be 25 mm tall. A 23 mm front is the V3 part.
+4. Check the screw is M3 x 16. A 12 mm screw never reaches the threads, and an 18 mm one bottoms out.
 
 ## My device seems corrupted
 
