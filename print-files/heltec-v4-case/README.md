@@ -32,7 +32,7 @@ Open the file in your slicer and add text there. If you share your version, cred
 
 ## Source and license
 
-These files are **not** covered by this repository's MIT license. They are under LICENSE-TBD.
+These files are **not** covered by this repository's MIT license. They are under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0), checked on the H1+ Printables page on 2026-12-26. The H1 case it is based on is listed there as Attribution, NonCommercial, ShareAlike too.
 
 | Design | Designer |
 |---|---|
