@@ -4,6 +4,7 @@ How the work in this repo came about: what was asked, the context at the time, w
 
 | Date | Discussion | Status |
 |---|---|---|
+| 2026-12-26 | [Link the official MeshCore website](2026-12-26-official-meshcore-website-link.md) | Concluded |
 | 2026-12-26 | [Ready-to-print case files for the club](2026-12-26-ready-to-print-case-files.md) | Open |
 | 2026-12-24 | [Shopping list for the club handheld prototypes](2026-12-24-club-handheld-shopping-list.md) | Open |
 | 2026-12-23 | [Heltec V4 handheld as the Starter build sheet](2026-12-23-heltec-v4-starter-build-sheet.md) | Open |

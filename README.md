@@ -1,6 +1,6 @@
 # WR4VR MeshCore Mesh
 
-A multi-county [MeshCore](https://meshcore.co.uk) LoRa mesh centered on Villa Rica, Georgia, planned by members of the WR4VR amateur radio club.
+A multi-county [MeshCore](https://meshcore.io) LoRa mesh centered on Villa Rica, Georgia, planned by members of the WR4VR amateur radio club.
 
 MeshCore gives you off-grid text messaging over low-power 915 MHz LoRa radios. It runs license-free under FCC Part 15, so anyone can join. You don't need a ham license.
 
