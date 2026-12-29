@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | **Draft v0.1 for discussion.** Nothing here is decided. It is a first stab for the club to pull apart. |
-| Last reviewed | 2026-12-07 |
+| Last reviewed | 2026-12-07 (part updated 2026-12-26) |
 | Applies to | Every kind of MeshCore radio the club plans, builds, kits or recommends |
 | Firmware checked | MeshCore v1.19.0 (released 2026-12-03) |
 
@@ -340,6 +340,15 @@ Each family gets one symbol, so mesh diagrams read like a blueprint everyone und
 | Q10 | Any family missing, or any that should go? | Open |
 | Q11 | Do the diagram symbols make sense? | Discuss once names settle |
 | Q12 | Is the Canopy repeater its own family, or a mounting option for Home and Community repeaters? | Its own family |
+
+## How to give feedback
+
+There will be two ways to answer, with the same numbered questions in both:
+
+- **GitHub Discussions** in this repository, for members with a GitHub account.
+- **A Google Form**, for everyone else. You won't need a GitHub account.
+
+> **TBD — verify:** neither is open yet. The links go here when they are.
 
 ## Next steps after feedback
 
