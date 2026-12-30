@@ -4,6 +4,7 @@ How the work in this repo came about: what was asked, the context at the time, w
 
 | Date | Discussion | Status |
 |---|---|---|
+| 2026-12-30 | [Share the case designs with the club](2026-12-30-share-case-designs-with-the-club.md) | Open |
 | 2026-12-26 | [How the club gives feedback](2026-12-26-how-the-club-gives-feedback.md) | Open |
 | 2026-12-26 | [Link the official MeshCore website](2026-12-26-official-meshcore-website-link.md) | Concluded |
 | 2026-12-26 | [Ready-to-print case files for the club](2026-12-26-ready-to-print-case-files.md) | Open |
