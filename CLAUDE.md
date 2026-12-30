@@ -43,6 +43,7 @@ The WR4VR amateur radio club's plan for a multi-county MeshCore mesh. **Public r
 ### Repo rules
 
 - Public and shared with the club: no private information about Chris or anyone else, no home locations, no names of club members (use roles).
+- Finished club files (STL, pictures, PDFs) and club documents go here. CAD source stays in the private `fabrication` repo ([What belongs here](docs/README.md#what-belongs-here)).
 - Every fact is checked against an official MeshCore source; anything not yet checked or decided by the club is marked **TBD — verify**.
 
 ### Before you change anything here

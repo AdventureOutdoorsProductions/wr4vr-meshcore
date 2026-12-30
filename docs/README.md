@@ -18,6 +18,16 @@ Start here. This page lists every document in this repository and who it is for.
 - **verify** next to a price: a placeholder. Check the seller's page on the day you order.
 - Every MeshCore fact comes from an official source listed in [Sources](sources.md).
 
+## What belongs here
+
+This repository is public. Anyone can read it.
+
+| Goes here | Stays out |
+|---|---|
+| Club designs, standards and build guides | Original design files (CAD source), kept in a private Adventure Outdoors Productions repository |
+| Finished files to use: STL files, pictures, diagrams, PDFs | Members' names, contact details and home locations |
+| Meeting notes, following the [meeting privacy rules](../meetings/README.md#privacy) | Passwords and private channel keys |
+
 ## Network planning
 
 For the planning team.
@@ -54,6 +64,7 @@ For anyone who wants to send and receive messages.
 |---|---|
 | [Starter build](companion/starter.md) | Heltec V4 handheld: battery, GPS, 3D-printed case, phone app. Also what to do with parts you already have. |
 | [Handheld prototypes shopping list](companion/handheld-prototype-bom.md) | Electronics for the RAK4631 handheld prototypes, with a block diagram |
+| [Handheld case designs](companion/handheld-cases.md) | Two proposed 3D-printed cases, with lanyard and car mount options (draft for feedback) |
 | [Pocket build](companion/pocket.md) | Seeed T1000-E or RAK WisMesh Tag, ready-made |
 | [Standalone build](companion/standalone.md) | LilyGO T-Deck, with its own screen and keyboard |
 | [Home base build](companion/home-base.md) | A companion with an attic or rooftop antenna |
@@ -71,6 +82,7 @@ For anyone who wants to send and receive messages.
 
 | Folder | What it holds |
 |---|---|
+| [`print-files/`](../print-files/) | Ready-to-print 3D files |
 | [`inventory/`](../inventory/) | Spreadsheets (CSV) of installed repeaters and candidate sites |
 | [`configs/`](../configs/README.md) | Standard configuration files and scripts (placeholder) |
 | [`diagrams/`](../diagrams/README.md) | Network and build diagrams (placeholder) |
